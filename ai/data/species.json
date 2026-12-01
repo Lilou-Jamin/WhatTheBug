@@ -1,0 +1,77 @@
+[
+    {
+        "id": 1,
+        "scientificName": "Coccinella septempunctata",
+        "commonName": "Coccinelle à sept points"
+    },
+    {
+        "id": 2,
+        "scientificName": "Harmonia axyridis",
+        "commonName": "Coccinelle asiatique"
+    },
+    {
+        "id": 3,
+        "scientificName": "Apis mellifera",
+        "commonName": "Abeille domestique"
+    },
+    {
+        "id": 4,
+        "scientificName": "Bombus terrestris",
+        "commonName": "Bourdon terrestre"
+    },
+    {
+        "id": 5,
+        "scientificName": "Vespa crabro",
+        "commonName": "Frelon européen"
+    },
+    {
+        "id": 6,
+        "scientificName": "Vespa velutina",
+        "commonName": "Frelon asiatique"
+    },
+    {
+        "id": 7,
+        "scientificName": "Vespula germanica",
+        "commonName": "Guêpe germanique"
+    },
+    {
+        "id": 8,
+        "scientificName": "Papilio machaon",
+        "commonName": "Machaon"
+    },
+    {
+        "id": 9,
+        "scientificName": "Vanessa atalanta",
+        "commonName": "Vulcain"
+    },
+    {
+        "id": 10,
+        "scientificName": "Aglais io",
+        "commonName": "Paon-du-jour"
+    },
+    {
+        "id": 11,
+        "scientificName": "Lucanus cervus",
+        "commonName": "Lucane cerf-volant"
+    },
+    {
+        "id": 12,
+        "scientificName": "Pyrrhocoris apterus",
+        "commonName": "Gendarme"
+    },
+    {
+        "id": 13,
+        "scientificName": "Musca domestica",
+        "commonName": "Mouche domestique"
+    },
+    {
+        "id": 14,
+        "scientificName": "Mantis religiosa",
+        "commonName": "Mante religieuse"
+    },
+    {
+        "id": 15,
+        "scientificName": "Forficula auricularia",
+        "commonName": "Perce-oreille"
+    }
+]
