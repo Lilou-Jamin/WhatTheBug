@@ -7,6 +7,14 @@ from PIL import Image
 
 import hashlib
 
+from services.validation import ImageValidator
+
+from config import (
+    MIN_SPECIES_SIMILARITY,
+    MIN_PREDICTION_SCORE,
+    MIN_SCORE_MARGIN,
+    TOP_K
+)
 class InsectClassifier:
 
     def __init__(self):
@@ -34,7 +42,12 @@ class InsectClassifier:
 
         self.species = self.load_species()
         self.text_features = self.prepare_species()
-
+        self.validator = ImageValidator(
+            model=self.model,
+            tokenizer=self.tokenizer,
+            device=self.device
+        )
+        
         print("BioCLIP 2 chargé avec succès !")
 
     def load_species(self):
@@ -151,7 +164,122 @@ class InsectClassifier:
         return text_features.to(self.device)
 
     @torch.inference_mode()
-    def predict(self, image: Image.Image, top_k: int = 3):
+    def predict(self, image: Image.Image, top_k: int = TOP_K):
+
+        # 1. Encodage de l'image
+        image_features = self.encode_image(image)
+
+        # 2. Vérification du contenu
+        validation = self.validator.validate(
+            image_features
+        )
+
+        if not validation["isInsect"]:
+            return {
+                "status": "not_insect",
+                "message": (
+                    "Aucun insecte n'a pu être reconnu "
+                    "dans cette photographie."
+                ),
+                "validation": validation,
+                "metrics": None,
+                "predictions": []
+            }
+
+        # 3. Comparaison avec les espèces du catalogue
+        similarities = (
+            image_features @ self.text_features.T
+        )
+
+        logits = (
+            self.model.logit_scale.exp()
+            * similarities
+        )
+
+        probabilities = logits.softmax(dim=-1)
+
+        # 4. Récupération des meilleures prédictions
+        top_k = min(
+            max(top_k, 2),
+            len(self.species)
+        )
+
+        scores, indices = probabilities.topk(
+            top_k,
+            dim=-1
+        )
+
+        predictions = []
+
+        for score, index in zip(scores[0], indices[0]):
+
+            species_index = index.item()
+
+            species = self.species[species_index]
+
+            similarity = similarities[
+                0, species_index
+            ].item()
+
+            predictions.append({
+                **species,
+                "score": round(score.item() * 100, 2),
+                "similarity": round(similarity, 4)
+            })
+
+        # 5. Calcul des métriques
+        best_index = indices[0, 0].item()
+
+        best_score = scores[0, 0].item() * 100
+
+        second_score = (
+            scores[0, 1].item() * 100
+            if top_k > 1
+            else 0
+        )
+
+        best_similarity = similarities[
+            0, best_index
+        ].item()
+
+        margin = best_score - second_score
+
+        # 6. Détermination du statut
+        status = self.determine_status(
+            best_similarity,
+            best_score,
+            second_score
+        )
+
+        messages = {
+            "identified": (
+                "Une espèce probable a été identifiée."
+            ),
+            "uncertain": (
+                "L'identification est incertaine. "
+                "Essayez une photographie plus précise."
+            ),
+            "unknown": (
+                "Aucune espèce du catalogue ne correspond "
+                "suffisamment à cette photographie."
+            )
+        }
+
+        return {
+            "status": status,
+            "message": messages[status],
+            "validation": validation,
+            "metrics": {
+                "bestScore": round(best_score, 2),
+                "bestSimilarity": round(best_similarity, 4),
+                "scoreMargin": round(margin, 2)
+            },
+            "predictions": predictions
+        }
+
+    @torch.inference_mode()
+    def encode_image(self, image: Image.Image):
+
         image = image.convert("RGB")
 
         image_tensor = (
@@ -164,31 +292,27 @@ class InsectClassifier:
             image_tensor
         )
 
-        image_features = (
-            image_features
-            / image_features.norm(dim=-1, keepdim=True)
+        return torch.nn.functional.normalize(
+            image_features,
+            dim=-1
         )
 
-        logits = (
-            self.model.logit_scale.exp()
-            * image_features
-            @ self.text_features.T
-        )
+    def determine_status(
+        self,
+        similarity: float,
+        best_score: float,
+        second_score: float
+    ):
 
-        probabilities = logits.softmax(dim=-1)
+        margin = best_score - second_score
 
-        top_k = min(top_k, len(self.species))
+        if similarity < MIN_SPECIES_SIMILARITY:
+            return "unknown"
 
-        scores, indices = probabilities.topk(top_k, dim=-1)
+        if (
+            best_score < MIN_PREDICTION_SCORE
+            or margin < MIN_SCORE_MARGIN
+        ):
+            return "uncertain"
 
-        predictions = []
-
-        for score, index in zip(scores[0], indices[0]):
-            species = self.species[index.item()]
-
-        predictions.append({
-            **species,
-            "score": round(score.item() * 100, 2)
-        })
-
-        return predictions
+        return "identified"

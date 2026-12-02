@@ -5,6 +5,7 @@ from services.classifier import InsectClassifier
 
 
 def main():
+
     classifier = InsectClassifier()
 
     image_path = (
@@ -12,17 +13,35 @@ def main():
     )
 
     with Image.open(image_path) as image:
-        predictions = classifier.predict(image)
+        result = classifier.predict(image)
 
     print("\n=== WHAT THE BUG ===\n")
 
-    for index, prediction in enumerate(predictions, start=1):
+    print(f"Statut : {result['status']}")
+    print(f"Message : {result['message']}")
+
+    print(
+        f"Score insecte : "
+        f"{result['validation']['insectScore']} %"
+    )
+
+    print(f"Métriques : {result['metrics']}")
+
+    for index, prediction in enumerate(
+        result["predictions"],
+        start=1
+    ):
         print(
-            f"{index}. {prediction['commonName']} "
-            f"({prediction['scientificName']})"
+            f"\n{index}. "
+            f"{prediction['commonName']}"
         )
 
-        print(f"Score : {prediction['score']} %\n")
+        print(f"Score : {prediction['score']} %")
+
+        print(
+            f"Similarité : "
+            f"{prediction['similarity']}"
+        )
 
 
 if __name__ == "__main__":

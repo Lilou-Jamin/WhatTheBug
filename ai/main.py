@@ -59,7 +59,7 @@ def predict(file: UploadFile = File(...)):
 
     try:
         with Image.open(BytesIO(content)) as image:
-            predictions = app.state.classifier.predict(image)
+            result = app.state.classifier.predict(image)
 
     except (
         UnidentifiedImageError,
@@ -74,5 +74,5 @@ def predict(file: UploadFile = File(...)):
     return {
         "model": "BioCLIP 2",
         "candidateCount": len(app.state.classifier.species),
-        "predictions": predictions
+        **result
     }
