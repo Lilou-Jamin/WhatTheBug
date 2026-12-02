@@ -3,6 +3,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 
 import identifyRoutes from "./routes/identify.routes.js";
+import speciesRoutes from "./routes/species.routes.js";
 
 import {
     errorHandler
@@ -29,6 +30,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.use("/api", identifyRoutes);
+app.use("/api", speciesRoutes);
 
 app.use(errorHandler);
 

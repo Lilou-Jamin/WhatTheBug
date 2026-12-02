@@ -5,7 +5,7 @@ from fastapi import FastAPI, UploadFile, File, HTTPException
 from PIL import Image, UnidentifiedImageError
 
 from services.classifier import InsectClassifier
-
+from routes.species import router as species_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -20,6 +20,7 @@ app = FastAPI(
     lifespan=lifespan
 )
 
+app.include_router(species_router)
 
 @app.get("/health")
 def health():

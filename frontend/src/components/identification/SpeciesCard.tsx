@@ -7,6 +7,10 @@ import type {
     Prediction
 } from "../../types/identification.types";
 
+import { Link } from "react-router-dom";
+
+import SpeciesImage from "../catalog/SpeciesImage";
+
 interface SpeciesCardProps {
     prediction: Prediction;
     rank: number;
@@ -66,6 +70,23 @@ export default function SpeciesCard({
             </div>
 
             <div className="mt-6">
+
+                {prediction.image && (
+
+                    <div className="mt-5 overflow-hidden rounded-xl">
+
+                        <SpeciesImage
+                            species={prediction}
+                            className="h-56"
+                        />
+
+                        <p className="mt-2 text-xs text-gray-500">
+                            Photographie de référence de l'espèce proposée.
+                        </p>
+
+                    </div>
+
+                )}
 
                 <div className="mb-2 flex items-center
                                 justify-between">
@@ -151,6 +172,13 @@ export default function SpeciesCard({
 
             )}
 
+            <Link
+                to={`/species/${prediction.id}`}
+                className="mt-4 block text-sm font-medium
+                        text-forest-700 hover:underline"
+            >
+                Découvrir la fiche complète de cette espèce
+            </Link>
         </article>
     );
 }

@@ -10,7 +10,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Maniola",
-        "occurrenceCount": 328058
+        "occurrenceCount": 328058,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620023027/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Céline",
+            "rightsHolder": "Céline",
+            "source": "https://www.gbif.org/occurrence/6170866625"
+        }
     },
     {
         "id": 4297429,
@@ -23,7 +30,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 312795
+        "occurrenceCount": 312795,
+        "image": {
+            "url": "https://data.nhm.ac.uk/media/60c67bd1-66ca-4f23-bbec-fb6e7f8765a9",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": "The Trustees of the Natural History Museum, London",
+            "source": "https://www.gbif.org/occurrence/3915790611"
+        }
     },
     {
         "id": 1898286,
@@ -36,7 +50,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Vanessa",
-        "occurrenceCount": 281833
+        "occurrenceCount": 281833,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607168844/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6131153175"
+        }
     },
     {
         "id": 8049830,
@@ -49,7 +70,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Pararge",
-        "occurrenceCount": 273975
+        "occurrenceCount": 273975,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607660623/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6130115178"
+        }
     },
     {
         "id": 1911461,
@@ -62,7 +90,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Coenonympha",
-        "occurrenceCount": 259365
+        "occurrenceCount": 259365,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633709223/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6188094913"
+        }
     },
     {
         "id": 5140214,
@@ -75,7 +110,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Polyommatus",
-        "occurrenceCount": 218051
+        "occurrenceCount": 218051,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637289533/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6195234668"
+        }
     },
     {
         "id": 1920712,
@@ -88,7 +130,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Gonepteryx",
-        "occurrenceCount": 210101
+        "occurrenceCount": 210101,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618439190/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6163142281"
+        }
     },
     {
         "id": 1632309,
@@ -101,7 +150,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 208560
+        "occurrenceCount": 208560,
+        "image": null
     },
     {
         "id": 1631357,
@@ -114,7 +164,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 208530
+        "occurrenceCount": 208530,
+        "image": null
     },
     {
         "id": 1631793,
@@ -127,7 +178,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 208530
+        "occurrenceCount": 208530,
+        "image": null
     },
     {
         "id": 1423395,
@@ -140,7 +192,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Ischnura",
-        "occurrenceCount": 200647
+        "occurrenceCount": 200647,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634139012/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "James Graham",
+            "rightsHolder": "James Graham",
+            "source": "https://www.gbif.org/occurrence/6188609683"
+        }
     },
     {
         "id": 4535827,
@@ -153,7 +212,8 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Aglais",
-        "occurrenceCount": 197246
+        "occurrenceCount": 197246,
+        "image": null
     },
     {
         "id": 7854318,
@@ -166,7 +226,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Melanargia",
-        "occurrenceCount": 189113
+        "occurrenceCount": 189113,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669462528/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Noé Fleury Frouart",
+            "rightsHolder": "Noé Fleury Frouart",
+            "source": "https://www.gbif.org/occurrence/6352365567"
+        }
     },
     {
         "id": 1920496,
@@ -179,7 +246,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Pieris",
-        "occurrenceCount": 189098
+        "occurrenceCount": 189098,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618476417/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6163181735"
+        }
     },
     {
         "id": 4299368,
@@ -192,7 +266,8 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Vanessa",
-        "occurrenceCount": 151695
+        "occurrenceCount": 151695,
+        "image": null
     },
     {
         "id": 7622059,
@@ -205,7 +280,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Pyronia",
-        "occurrenceCount": 139854
+        "occurrenceCount": 139854,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675569326/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6398683604"
+        }
     },
     {
         "id": 1938214,
@@ -218,7 +300,14 @@
         "order": "Lepidoptera",
         "family": "Papilionidae",
         "genus": "Iphiclides",
-        "occurrenceCount": 133356
+        "occurrenceCount": 133356,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629648196/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "François Dunoyer",
+            "rightsHolder": "François Dunoyer",
+            "source": "https://www.gbif.org/occurrence/6185800463"
+        }
     },
     {
         "id": 1920506,
@@ -231,7 +320,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Pieris",
-        "occurrenceCount": 132130
+        "occurrenceCount": 132130,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612109624/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Charly Jestin-Bellanger",
+            "rightsHolder": "Charly Jestin-Bellanger",
+            "source": "https://www.gbif.org/occurrence/6133249546"
+        }
     },
     {
         "id": 1423859,
@@ -244,7 +340,8 @@
         "order": "Odonata",
         "family": "Platycnemididae",
         "genus": "Platycnemis",
-        "occurrenceCount": 131870
+        "occurrenceCount": 131870,
+        "image": null
     },
     {
         "id": 8225376,
@@ -257,7 +354,14 @@
         "order": "Lepidoptera",
         "family": "Papilionidae",
         "genus": "Papilio",
-        "occurrenceCount": 131781
+        "occurrenceCount": 131781,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628073990/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6185281569"
+        }
     },
     {
         "id": 1909398,
@@ -270,7 +374,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Argynnis",
-        "occurrenceCount": 131669
+        "occurrenceCount": 131669,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/672182300/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6918658746"
+        }
     },
     {
         "id": 5051775,
@@ -283,7 +394,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Anax",
-        "occurrenceCount": 130824
+        "occurrenceCount": 130824,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651962221/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6252196152"
+        }
     },
     {
         "id": 1924494,
@@ -296,7 +414,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Loweia",
-        "occurrenceCount": 130777
+        "occurrenceCount": 130777,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647727805/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Céline",
+            "rightsHolder": "Céline",
+            "source": "https://www.gbif.org/occurrence/6234396257"
+        }
     },
     {
         "id": 5137612,
@@ -309,7 +434,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Colias",
-        "occurrenceCount": 130237
+        "occurrenceCount": 130237,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606363073/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6131197170"
+        }
     },
     {
         "id": 1428686,
@@ -322,7 +454,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Orthetrum",
-        "occurrenceCount": 129596
+        "occurrenceCount": 129596,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633695387/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Héléna Pinto-Barraud",
+            "rightsHolder": "Héléna Pinto-Barraud",
+            "source": "https://www.gbif.org/occurrence/6188603322"
+        }
     },
     {
         "id": 1920494,
@@ -335,7 +474,8 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Pieris",
-        "occurrenceCount": 128249
+        "occurrenceCount": 128249,
+        "image": null
     },
     {
         "id": 1421964,
@@ -348,7 +488,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Coenagrion",
-        "occurrenceCount": 126297
+        "occurrenceCount": 126297,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648523583/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Mathieu Roumet",
+            "rightsHolder": "Mathieu Roumet",
+            "source": "https://www.gbif.org/occurrence/6234199057"
+        }
     },
     {
         "id": 1919712,
@@ -361,7 +508,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Anthocharis",
-        "occurrenceCount": 125126
+        "occurrenceCount": 125126,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624965981/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6179147023"
+        }
     },
     {
         "id": 1898544,
@@ -374,7 +528,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Polygonia",
-        "occurrenceCount": 124223
+        "occurrenceCount": 124223,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619531133/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6170813256"
+        }
     },
     {
         "id": 1632338,
@@ -387,7 +548,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 119523
+        "occurrenceCount": 119523,
+        "image": null
     },
     {
         "id": 1427037,
@@ -400,7 +562,14 @@
         "order": "Odonata",
         "family": "Calopterygidae",
         "genus": "Calopteryx",
-        "occurrenceCount": 119290
+        "occurrenceCount": 119290,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643703110/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "bogsuckers",
+            "rightsHolder": "bogsuckers",
+            "source": "https://www.gbif.org/occurrence/6234242058"
+        }
     },
     {
         "id": 1894840,
@@ -413,7 +582,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Aglais",
-        "occurrenceCount": 112863
+        "occurrenceCount": 112863,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611180998/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6133254606"
+        }
     },
     {
         "id": 1632059,
@@ -426,7 +602,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104470
+        "occurrenceCount": 104470,
+        "image": null
     },
     {
         "id": 1632086,
@@ -439,7 +616,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104336
+        "occurrenceCount": 104336,
+        "image": null
     },
     {
         "id": 1632375,
@@ -452,7 +630,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104335
+        "occurrenceCount": 104335,
+        "image": null
     },
     {
         "id": 1632229,
@@ -465,7 +644,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104301
+        "occurrenceCount": 104301,
+        "image": null
     },
     {
         "id": 1631463,
@@ -478,7 +658,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104296
+        "occurrenceCount": 104296,
+        "image": null
     },
     {
         "id": 1631747,
@@ -491,7 +672,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104288
+        "occurrenceCount": 104288,
+        "image": null
     },
     {
         "id": 1632883,
@@ -504,7 +686,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Ceratopogon",
-        "occurrenceCount": 104287
+        "occurrenceCount": 104287,
+        "image": null
     },
     {
         "id": 1631721,
@@ -517,7 +700,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104286
+        "occurrenceCount": 104286,
+        "image": null
     },
     {
         "id": 1632113,
@@ -530,7 +714,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104278
+        "occurrenceCount": 104278,
+        "image": null
     },
     {
         "id": 10731405,
@@ -543,7 +728,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104276
+        "occurrenceCount": 104276,
+        "image": null
     },
     {
         "id": 1631408,
@@ -556,7 +742,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104272
+        "occurrenceCount": 104272,
+        "image": null
     },
     {
         "id": 1631882,
@@ -569,7 +756,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104271
+        "occurrenceCount": 104271,
+        "image": null
     },
     {
         "id": 1631634,
@@ -582,7 +770,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104270
+        "occurrenceCount": 104270,
+        "image": null
     },
     {
         "id": 1631974,
@@ -595,7 +784,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104270
+        "occurrenceCount": 104270,
+        "image": null
     },
     {
         "id": 1631825,
@@ -608,7 +798,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104268
+        "occurrenceCount": 104268,
+        "image": null
     },
     {
         "id": 1632045,
@@ -621,7 +812,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104268
+        "occurrenceCount": 104268,
+        "image": null
     },
     {
         "id": 1631622,
@@ -634,7 +826,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104266
+        "occurrenceCount": 104266,
+        "image": null
     },
     {
         "id": 1632257,
@@ -647,7 +840,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104266
+        "occurrenceCount": 104266,
+        "image": null
     },
     {
         "id": 1631113,
@@ -660,7 +854,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631149,
@@ -673,7 +868,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631150,
@@ -686,7 +882,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631180,
@@ -699,7 +896,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631190,
@@ -712,7 +910,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631242,
@@ -725,7 +924,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631266,
@@ -738,7 +938,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631279,
@@ -751,7 +952,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631376,
@@ -764,7 +966,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631466,
@@ -777,7 +980,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631515,
@@ -790,7 +994,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631596,
@@ -803,7 +1008,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": {
+            "url": "https://data.nhm.ac.uk/media/9b1eac9f-866d-478b-b2a1-65d28c77ccb4",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": "The Trustees of the Natural History Museum, London",
+            "source": "https://www.gbif.org/occurrence/3915791008"
+        }
     },
     {
         "id": 1631683,
@@ -816,7 +1028,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631695,
@@ -829,7 +1042,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631707,
@@ -842,7 +1056,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631718,
@@ -855,7 +1070,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631728,
@@ -868,7 +1084,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631744,
@@ -881,7 +1098,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631745,
@@ -894,7 +1112,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631777,
@@ -907,7 +1126,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631811,
@@ -920,7 +1140,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631820,
@@ -933,7 +1154,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631834,
@@ -946,7 +1168,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631877,
@@ -959,7 +1182,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631924,
@@ -972,7 +1196,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631989,
@@ -985,7 +1210,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1631998,
@@ -998,7 +1224,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632005,
@@ -1011,7 +1238,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": {
+            "url": "https://data.nhm.ac.uk/media/c58aee29-5479-4ddb-948d-fe40d2fac3eb",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": "The Trustees of the Natural History Museum, London",
+            "source": "https://www.gbif.org/occurrence/3915788932"
+        }
     },
     {
         "id": 1632048,
@@ -1024,7 +1258,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632051,
@@ -1037,7 +1272,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632120,
@@ -1050,7 +1286,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632122,
@@ -1063,7 +1300,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632155,
@@ -1076,7 +1314,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632179,
@@ -1089,7 +1328,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632225,
@@ -1102,7 +1342,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632245,
@@ -1115,7 +1356,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632255,
@@ -1128,7 +1370,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632274,
@@ -1141,7 +1384,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632286,
@@ -1154,7 +1398,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632329,
@@ -1167,7 +1412,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": {
+            "url": "https://data.nhm.ac.uk/media/0d5c79a1-9293-4008-a423-f3cc326b4cdb",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": "The Trustees of the Natural History Museum, London",
+            "source": "https://www.gbif.org/occurrence/3881066387"
+        }
     },
     {
         "id": 1632370,
@@ -1180,7 +1432,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632384,
@@ -1193,7 +1446,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632419,
@@ -1206,7 +1460,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632424,
@@ -1219,7 +1474,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632446,
@@ -1232,7 +1488,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632459,
@@ -1245,7 +1502,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": {
+            "url": "https://data.nhm.ac.uk/media/e29d8815-f9b8-4c17-b4d0-f14fabdcf13b",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": "The Trustees of the Natural History Museum, London",
+            "source": "https://www.gbif.org/occurrence/3881045371"
+        }
     },
     {
         "id": 1632461,
@@ -1258,7 +1522,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632523,
@@ -1271,7 +1536,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1632544,
@@ -1284,7 +1550,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 4520483,
@@ -1297,7 +1564,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 4520496,
@@ -1310,7 +1578,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 4520502,
@@ -1323,7 +1592,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 4520506,
@@ -1336,7 +1606,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 8490791,
@@ -1349,7 +1620,8 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 104265
+        "occurrenceCount": 104265,
+        "image": null
     },
     {
         "id": 1929697,
@@ -1362,7 +1634,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lycaena",
-        "occurrenceCount": 104159
+        "occurrenceCount": 104159,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625393020/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "anasacuta",
+            "rightsHolder": "anasacuta",
+            "source": "https://www.gbif.org/occurrence/6178450422"
+        }
     },
     {
         "id": 1427883,
@@ -1375,7 +1654,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Libellula",
-        "occurrenceCount": 101654
+        "occurrenceCount": 101654,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637702624/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6195945129"
+        }
     },
     {
         "id": 1427067,
@@ -1388,7 +1674,14 @@
         "order": "Odonata",
         "family": "Calopterygidae",
         "genus": "Calopteryx",
-        "occurrenceCount": 98420
+        "occurrenceCount": 98420,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637260691/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "robinwhistles",
+            "rightsHolder": "robinwhistles",
+            "source": "https://www.gbif.org/occurrence/6195238944"
+        }
     },
     {
         "id": 1428217,
@@ -1401,7 +1694,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Sympetrum",
-        "occurrenceCount": 95492
+        "occurrenceCount": 95492,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659047413/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6320275663"
+        }
     },
     {
         "id": 1692898,
@@ -1414,7 +1714,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Tettigonia",
-        "occurrenceCount": 94915
+        "occurrenceCount": 94915,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624974011/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Matthieu Trotignon",
+            "rightsHolder": "Matthieu Trotignon",
+            "source": "https://www.gbif.org/occurrence/6178710181"
+        }
     },
     {
         "id": 1864652,
@@ -1427,7 +1734,14 @@
         "order": "Lepidoptera",
         "family": "Sphingidae",
         "genus": "Macroglossum",
-        "occurrenceCount": 94061
+        "occurrenceCount": 94061,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612666908/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6133270655"
+        }
     },
     {
         "id": 1933095,
@@ -1440,7 +1754,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Aricia",
-        "occurrenceCount": 87830
+        "occurrenceCount": 87830,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642986130/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Charly Jestin-Bellanger",
+            "rightsHolder": "Charly Jestin-Bellanger",
+            "source": "https://www.gbif.org/occurrence/6234376605"
+        }
     },
     {
         "id": 1920218,
@@ -1453,7 +1774,8 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Aporia",
-        "occurrenceCount": 87673
+        "occurrenceCount": 87673,
+        "image": null
     },
     {
         "id": 1423540,
@@ -1466,7 +1788,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Pyrrhosoma",
-        "occurrenceCount": 87017
+        "occurrenceCount": 87017,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627705897/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lisa PALANDRI",
+            "rightsHolder": "Lisa PALANDRI",
+            "source": "https://www.gbif.org/occurrence/6185821597"
+        }
     },
     {
         "id": 7389824,
@@ -1479,7 +1808,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Ochlodes",
-        "occurrenceCount": 83051
+        "occurrenceCount": 83051,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654149196/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6273938409"
+        }
     },
     {
         "id": 5051273,
@@ -1492,7 +1828,8 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Enallagma",
-        "occurrenceCount": 77955
+        "occurrenceCount": 77955,
+        "image": null
     },
     {
         "id": 1428345,
@@ -1505,7 +1842,8 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Sympetrum",
-        "occurrenceCount": 75585
+        "occurrenceCount": 75585,
+        "image": null
     },
     {
         "id": 1925918,
@@ -1518,7 +1856,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Celastrina",
-        "occurrenceCount": 75575
+        "occurrenceCount": 75575,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620606971/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6171368816"
+        }
     },
     {
         "id": 1716462,
@@ -1531,7 +1876,14 @@
         "order": "Orthoptera",
         "family": "Gryllidae",
         "genus": "Gryllus",
-        "occurrenceCount": 74847
+        "occurrenceCount": 74847,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625313124/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Tim Johnson",
+            "rightsHolder": "Tim Johnson",
+            "source": "https://www.gbif.org/occurrence/6178811340"
+        }
     },
     {
         "id": 1427721,
@@ -1544,7 +1896,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Crocothemis",
-        "occurrenceCount": 74221
+        "occurrenceCount": 74221,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644290909/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "GRIMA Laurent",
+            "rightsHolder": "GRIMA Laurent",
+            "source": "https://www.gbif.org/occurrence/6234805206"
+        }
     },
     {
         "id": 7792296,
@@ -1557,7 +1916,8 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Pseudochorthippus",
-        "occurrenceCount": 73349
+        "occurrenceCount": 73349,
+        "image": null
     },
     {
         "id": 1925233,
@@ -1570,7 +1930,8 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lysandra",
-        "occurrenceCount": 68147
+        "occurrenceCount": 68147,
+        "image": null
     },
     {
         "id": 8393082,
@@ -1583,7 +1944,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Melitaea",
-        "occurrenceCount": 65693
+        "occurrenceCount": 65693,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646687075/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Noé Fleury Frouart",
+            "rightsHolder": "Noé Fleury Frouart",
+            "source": "https://www.gbif.org/occurrence/6234951863"
+        }
     },
     {
         "id": 1427915,
@@ -1596,7 +1964,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Libellula",
-        "occurrenceCount": 64569
+        "occurrenceCount": 64569,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645514320/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6234169404"
+        }
     },
     {
         "id": 7728366,
@@ -1609,7 +1984,8 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Coenonympha",
-        "occurrenceCount": 60824
+        "occurrenceCount": 60824,
+        "image": null
     },
     {
         "id": 1341976,
@@ -1622,7 +1998,14 @@
         "order": "Hymenoptera",
         "family": "Apidae",
         "genus": "Apis",
-        "occurrenceCount": 60616
+        "occurrenceCount": 60616,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604523707/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/5938116666"
+        }
     },
     {
         "id": 5865098,
@@ -1635,7 +2018,14 @@
         "order": "Odonata",
         "family": "Lestidae",
         "genus": "Chalcolestes",
-        "occurrenceCount": 60225
+        "occurrenceCount": 60225,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665226656/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "DDutrey",
+            "rightsHolder": "DDutrey",
+            "source": "https://www.gbif.org/occurrence/6480705083"
+        }
     },
     {
         "id": 1896841,
@@ -1648,7 +2038,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Aphantopus",
-        "occurrenceCount": 59251
+        "occurrenceCount": 59251,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674686426/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "dachsise",
+            "rightsHolder": "dachsise",
+            "source": "https://www.gbif.org/occurrence/6399151854"
+        }
     },
     {
         "id": 1722903,
@@ -1661,7 +2058,14 @@
         "order": "Orthoptera",
         "family": "Trigonidiidae",
         "genus": "Nemobius",
-        "occurrenceCount": 58033
+        "occurrenceCount": 58033,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608126389/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "ju_stine",
+            "rightsHolder": "ju_stine",
+            "source": "https://www.gbif.org/occurrence/6131479626"
+        }
     },
     {
         "id": 5137903,
@@ -1674,7 +2078,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Leptidea",
-        "occurrenceCount": 57005
+        "occurrenceCount": 57005,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646292962/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6234823469"
+        }
     },
     {
         "id": 8168644,
@@ -1687,7 +2098,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Melitaea",
-        "occurrenceCount": 56892
+        "occurrenceCount": 56892,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617729024/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Olmes W",
+            "rightsHolder": "Olmes W",
+            "source": "https://www.gbif.org/occurrence/6162846356"
+        }
     },
     {
         "id": 1425240,
@@ -1700,7 +2118,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Aeshna",
-        "occurrenceCount": 56204
+        "occurrenceCount": 56204,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686114614/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "harry beaman",
+            "rightsHolder": "harry beaman",
+            "source": "https://www.gbif.org/occurrence/6422935428"
+        }
     },
     {
         "id": 1311477,
@@ -1713,7 +2138,14 @@
         "order": "Hymenoptera",
         "family": "Vespidae",
         "genus": "Vespa",
-        "occurrenceCount": 55848
+        "occurrenceCount": 55848,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606655964/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6129941638"
+        }
     },
     {
         "id": 1920709,
@@ -1726,7 +2158,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Gonepteryx",
-        "occurrenceCount": 54902
+        "occurrenceCount": 54902,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612499807/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6133533322"
+        }
     },
     {
         "id": 1700310,
@@ -1739,7 +2178,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Oedipoda",
-        "occurrenceCount": 53158
+        "occurrenceCount": 53158,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648723961/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "GRIMA Laurent",
+            "rightsHolder": "GRIMA Laurent",
+            "source": "https://www.gbif.org/occurrence/6252856160"
+        }
     },
     {
         "id": 1422012,
@@ -1752,7 +2198,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Coenagrion",
-        "occurrenceCount": 52800
+        "occurrenceCount": 52800,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645021804/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6234344532"
+        }
     },
     {
         "id": 1428583,
@@ -1765,7 +2218,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Orthetrum",
-        "occurrenceCount": 52135
+        "occurrenceCount": 52135,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658622009/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6321205445"
+        }
     },
     {
         "id": 8001799,
@@ -1778,7 +2238,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Limenitis",
-        "occurrenceCount": 51073
+        "occurrenceCount": 51073,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634284300/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "dachsise",
+            "rightsHolder": "dachsise",
+            "source": "https://www.gbif.org/occurrence/6187977201"
+        }
     },
     {
         "id": 1905383,
@@ -1791,7 +2258,8 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Issoria",
-        "occurrenceCount": 50705
+        "occurrenceCount": 50705,
+        "image": null
     },
     {
         "id": 1423027,
@@ -1804,7 +2272,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Erythromma",
-        "occurrenceCount": 49968
+        "occurrenceCount": 49968,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633311319/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Héléna Pinto-Barraud",
+            "rightsHolder": "Héléna Pinto-Barraud",
+            "source": "https://www.gbif.org/occurrence/6187984113"
+        }
     },
     {
         "id": 5772890,
@@ -1817,7 +2292,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Boloria",
-        "occurrenceCount": 49703
+        "occurrenceCount": 49703,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633615096/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Charly Jestin-Bellanger",
+            "rightsHolder": "Charly Jestin-Bellanger",
+            "source": "https://www.gbif.org/occurrence/6188506217"
+        }
     },
     {
         "id": 5743122,
@@ -1830,7 +2312,14 @@
         "order": "Coleoptera",
         "family": "Lucanidae",
         "genus": "Lucanus",
-        "occurrenceCount": 49639
+        "occurrenceCount": 49639,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617817272/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6162913112"
+        }
     },
     {
         "id": 1902533,
@@ -1843,7 +2332,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Araschnia",
-        "occurrenceCount": 48996
+        "occurrenceCount": 48996,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637256351/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "robinwhistles",
+            "rightsHolder": "robinwhistles",
+            "source": "https://www.gbif.org/occurrence/6195240283"
+        }
     },
     {
         "id": 1426293,
@@ -1856,7 +2352,14 @@
         "order": "Odonata",
         "family": "Gomphidae",
         "genus": "Onychogomphus",
-        "occurrenceCount": 48241
+        "occurrenceCount": 48241,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666350215/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6334541623"
+        }
     },
     {
         "id": 4468550,
@@ -1869,7 +2372,8 @@
         "order": "Coleoptera",
         "family": "Curculionidae",
         "genus": "Xyleborinus",
-        "occurrenceCount": 48083
+        "occurrenceCount": 48083,
+        "image": null
     },
     {
         "id": 4990191,
@@ -1882,7 +2386,14 @@
         "order": "Coleoptera",
         "family": "Coccinellidae",
         "genus": "Coccinella",
-        "occurrenceCount": 47715
+        "occurrenceCount": 47715,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605106731/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Vincent Plat",
+            "rightsHolder": "Vincent Plat",
+            "source": "https://www.gbif.org/occurrence/5938131642"
+        }
     },
     {
         "id": 1708251,
@@ -1895,7 +2406,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Chorthippus",
-        "occurrenceCount": 47159
+        "occurrenceCount": 47159,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706157913/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6906735637"
+        }
     },
     {
         "id": 7936251,
@@ -1908,7 +2426,14 @@
         "order": "Odonata",
         "family": "Cordulegastridae",
         "genus": "Cordulegaster",
-        "occurrenceCount": 46840
+        "occurrenceCount": 46840,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619982787/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Florent",
+            "rightsHolder": "Florent",
+            "source": "https://www.gbif.org/occurrence/6179372325"
+        }
     },
     {
         "id": 1932411,
@@ -1921,7 +2446,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Callophrys",
-        "occurrenceCount": 46309
+        "occurrenceCount": 46309,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618145134/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6163210026"
+        }
     },
     {
         "id": 5791800,
@@ -1934,7 +2466,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Sympetrum",
-        "occurrenceCount": 45909
+        "occurrenceCount": 45909,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639600559/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6235502875"
+        }
     },
     {
         "id": 8270406,
@@ -1947,7 +2486,8 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Erynnis",
-        "occurrenceCount": 45532
+        "occurrenceCount": 45532,
+        "image": null
     },
     {
         "id": 8203812,
@@ -1960,7 +2500,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Colias",
-        "occurrenceCount": 44148
+        "occurrenceCount": 44148,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635581135/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6195749484"
+        }
     },
     {
         "id": 1925221,
@@ -1973,7 +2520,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lysandra",
-        "occurrenceCount": 43919
+        "occurrenceCount": 43919,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716723980/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yannick Brenz",
+            "rightsHolder": "Yannick Brenz",
+            "source": "https://www.gbif.org/occurrence/6499019197"
+        }
     },
     {
         "id": 4532532,
@@ -1986,7 +2540,14 @@
         "order": "Lepidoptera",
         "family": "Erebidae",
         "genus": "Euplagia",
-        "occurrenceCount": 42856
+        "occurrenceCount": 42856,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614948038/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Céline",
+            "rightsHolder": "Céline",
+            "source": "https://www.gbif.org/occurrence/6159156433"
+        }
     },
     {
         "id": 4535809,
@@ -1999,7 +2560,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Euphydryas",
-        "occurrenceCount": 42661
+        "occurrenceCount": 42661,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627507657/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6185157395"
+        }
     },
     {
         "id": 1424207,
@@ -2012,7 +2580,14 @@
         "order": "Odonata",
         "family": "Lestidae",
         "genus": "Sympecma",
-        "occurrenceCount": 42196
+        "occurrenceCount": 42196,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618390861/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6919102518"
+        }
     },
     {
         "id": 1913328,
@@ -2025,7 +2600,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Mellicta",
-        "occurrenceCount": 41656
+        "occurrenceCount": 41656,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665261669/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6334092734"
+        }
     },
     {
         "id": 1695297,
@@ -2038,7 +2620,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Pholidoptera",
-        "occurrenceCount": 41424
+        "occurrenceCount": 41424,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633871639/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6188316281"
+        }
     },
     {
         "id": 1708459,
@@ -2051,7 +2640,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Chorthippus",
-        "occurrenceCount": 41283
+        "occurrenceCount": 41283,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666562709/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Thomas Brel",
+            "rightsHolder": "Thomas Brel",
+            "source": "https://www.gbif.org/occurrence/6334129523"
+        }
     },
     {
         "id": 4402879,
@@ -2064,7 +2660,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Roeseliana",
-        "occurrenceCount": 39598
+        "occurrenceCount": 39598,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661492921/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "bogsuckers",
+            "rightsHolder": "bogsuckers",
+            "source": "https://www.gbif.org/occurrence/6352353021"
+        }
     },
     {
         "id": 8273661,
@@ -2077,7 +2680,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Thymelicus",
-        "occurrenceCount": 39288
+        "occurrenceCount": 39288,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663388913/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6918506471"
+        }
     },
     {
         "id": 1427936,
@@ -2090,7 +2700,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Libellula",
-        "occurrenceCount": 39248
+        "occurrenceCount": 39248,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645515190/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6234647764"
+        }
     },
     {
         "id": 1429717,
@@ -2103,7 +2720,14 @@
         "order": "Odonata",
         "family": "Corduliidae",
         "genus": "Cordulia",
-        "occurrenceCount": 38883
+        "occurrenceCount": 38883,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646353919/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "bigayon",
+            "rightsHolder": "bigayon",
+            "source": "https://www.gbif.org/occurrence/6234467530"
+        }
     },
     {
         "id": 8133678,
@@ -2116,7 +2740,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Thymelicus",
-        "occurrenceCount": 38871
+        "occurrenceCount": 38871,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667126049/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6352294931"
+        }
     },
     {
         "id": 1710802,
@@ -2129,7 +2760,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Omocestus",
-        "occurrenceCount": 38835
+        "occurrenceCount": 38835,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642995186/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Charly Jestin-Bellanger",
+            "rightsHolder": "Charly Jestin-Bellanger",
+            "source": "https://www.gbif.org/occurrence/6234950323"
+        }
     },
     {
         "id": 7934873,
@@ -2142,7 +2780,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Melitaea",
-        "occurrenceCount": 38020
+        "occurrenceCount": 38020,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625426655/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6179216662"
+        }
     },
     {
         "id": 1423259,
@@ -2155,7 +2800,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Ceriagrion",
-        "occurrenceCount": 37634
+        "occurrenceCount": 37634,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658214879/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6274044326"
+        }
     },
     {
         "id": 4456178,
@@ -2168,7 +2820,8 @@
         "order": "Coleoptera",
         "family": "Salpingidae",
         "genus": "Salpingus",
-        "occurrenceCount": 37022
+        "occurrenceCount": 37022,
+        "image": null
     },
     {
         "id": 7762841,
@@ -2181,7 +2834,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Nymphalis",
-        "occurrenceCount": 35670
+        "occurrenceCount": 35670,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617819793/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6162930237"
+        }
     },
     {
         "id": 4989904,
@@ -2194,7 +2854,14 @@
         "order": "Coleoptera",
         "family": "Coccinellidae",
         "genus": "Harmonia",
-        "occurrenceCount": 34936
+        "occurrenceCount": 34936,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606715342/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Fougeroux",
+            "rightsHolder": "Julien Fougeroux",
+            "source": "https://www.gbif.org/occurrence/6130134338"
+        }
     },
     {
         "id": 5020442,
@@ -2207,7 +2874,8 @@
         "order": "Coleoptera",
         "family": "Curculionidae",
         "genus": "Xyleborus",
-        "occurrenceCount": 34927
+        "occurrenceCount": 34927,
+        "image": null
     },
     {
         "id": 7712938,
@@ -2220,7 +2888,8 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Ladoga",
-        "occurrenceCount": 34716
+        "occurrenceCount": 34716,
+        "image": null
     },
     {
         "id": 1428595,
@@ -2233,7 +2902,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Orthetrum",
-        "occurrenceCount": 34626
+        "occurrenceCount": 34626,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646418856/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6234819504"
+        }
     },
     {
         "id": 1683067,
@@ -2246,7 +2922,8 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Conocephalus",
-        "occurrenceCount": 34519
+        "occurrenceCount": 34519,
+        "image": null
     },
     {
         "id": 8277078,
@@ -2259,7 +2936,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Carcharodus",
-        "occurrenceCount": 34497
+        "occurrenceCount": 34497,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632272975/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Bastien Le Mort",
+            "rightsHolder": "Bastien Le Mort",
+            "source": "https://www.gbif.org/occurrence/6187944579"
+        }
     },
     {
         "id": 5139156,
@@ -2272,7 +2956,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Cyaniris",
-        "occurrenceCount": 33400
+        "occurrenceCount": 33400,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655484847/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Olmes W",
+            "rightsHolder": "Olmes W",
+            "source": "https://www.gbif.org/occurrence/6273322068"
+        }
     },
     {
         "id": 6258028,
@@ -2285,7 +2976,14 @@
         "order": "Mantodea",
         "family": "Mantidae",
         "genus": "Mantis",
-        "occurrenceCount": 33283
+        "occurrenceCount": 33283,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604762904/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Léo Souillard",
+            "rightsHolder": "Léo Souillard",
+            "source": "https://www.gbif.org/occurrence/5938246734"
+        }
     },
     {
         "id": 1428715,
@@ -2298,7 +2996,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Orthetrum",
-        "occurrenceCount": 32312
+        "occurrenceCount": 32312,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666625935/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6333905893"
+        }
     },
     {
         "id": 7437802,
@@ -2311,7 +3016,14 @@
         "order": "Hemiptera",
         "family": "Pentatomidae",
         "genus": "Graphosoma",
-        "occurrenceCount": 32270
+        "occurrenceCount": 32270,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627466121/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6184897137"
+        }
     },
     {
         "id": 1938810,
@@ -2324,7 +3036,14 @@
         "order": "Lepidoptera",
         "family": "Papilionidae",
         "genus": "Parnassius",
-        "occurrenceCount": 31740
+        "occurrenceCount": 31740,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666506483/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "desertnaturalist",
+            "rightsHolder": "desertnaturalist",
+            "source": "https://www.gbif.org/occurrence/6334680677"
+        }
     },
     {
         "id": 1425177,
@@ -2337,7 +3056,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Aeshna",
-        "occurrenceCount": 31597
+        "occurrenceCount": 31597,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720111439/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "DDutrey",
+            "rightsHolder": "DDutrey",
+            "source": "https://www.gbif.org/occurrence/6498278369"
+        }
     },
     {
         "id": 1699474,
@@ -2350,7 +3076,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Euchorthippus",
-        "occurrenceCount": 31071
+        "occurrenceCount": 31071,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684138442/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6413333475"
+        }
     },
     {
         "id": 5020078,
@@ -2363,7 +3096,8 @@
         "order": "Coleoptera",
         "family": "Curculionidae",
         "genus": "Xyleborus",
-        "occurrenceCount": 30828
+        "occurrenceCount": 30828,
+        "image": null
     },
     {
         "id": 6221746,
@@ -2376,7 +3110,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Speyeria",
-        "occurrenceCount": 30366
+        "occurrenceCount": 30366,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687645430/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Yves",
+            "rightsHolder": "Yves",
+            "source": "https://www.gbif.org/occurrence/6422095515"
+        }
     },
     {
         "id": 4458755,
@@ -2389,7 +3130,8 @@
         "order": "Coleoptera",
         "family": "Mycetophagidae",
         "genus": "Litargus",
-        "occurrenceCount": 30316
+        "occurrenceCount": 30316,
+        "image": null
     },
     {
         "id": 8140883,
@@ -2402,7 +3144,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Brenthis",
-        "occurrenceCount": 29136
+        "occurrenceCount": 29136,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/672182367/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6918999666"
+        }
     },
     {
         "id": 5051947,
@@ -2415,7 +3164,14 @@
         "order": "Odonata",
         "family": "Gomphidae",
         "genus": "Gomphus",
-        "occurrenceCount": 28878
+        "occurrenceCount": 28878,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761768395/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Olivier Morel",
+            "rightsHolder": "Olivier Morel",
+            "source": "https://www.gbif.org/occurrence/6906705492"
+        }
     },
     {
         "id": 4486826,
@@ -2428,7 +3184,14 @@
         "order": "Hemiptera",
         "family": "Pyrrhocoridae",
         "genus": "Pyrrhocoris",
-        "occurrenceCount": 28731
+        "occurrenceCount": 28731,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605098181/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Vincent Plat",
+            "rightsHolder": "Vincent Plat",
+            "source": "https://www.gbif.org/occurrence/5938280374"
+        }
     },
     {
         "id": 5096614,
@@ -2441,7 +3204,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Ruspolia",
-        "occurrenceCount": 28719
+        "occurrenceCount": 28719,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686500666/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Florent",
+            "rightsHolder": "Florent",
+            "source": "https://www.gbif.org/occurrence/6422681595"
+        }
     },
     {
         "id": 1427008,
@@ -2454,7 +3224,14 @@
         "order": "Odonata",
         "family": "Calopterygidae",
         "genus": "Calopteryx",
-        "occurrenceCount": 28646
+        "occurrenceCount": 28646,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660861298/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "eloise kerroux",
+            "rightsHolder": "eloise kerroux",
+            "source": "https://www.gbif.org/occurrence/6320367049"
+        }
     },
     {
         "id": 1685298,
@@ -2467,7 +3244,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Platycleis",
-        "occurrenceCount": 28423
+        "occurrenceCount": 28423,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676031410/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6399644987"
+        }
     },
     {
         "id": 7951391,
@@ -2480,7 +3264,14 @@
         "order": "Odonata",
         "family": "Corduliidae",
         "genus": "Oxygastra",
-        "occurrenceCount": 28004
+        "occurrenceCount": 28004,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670141624/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Crebassa Jason",
+            "rightsHolder": "Crebassa Jason",
+            "source": "https://www.gbif.org/occurrence/6353021701"
+        }
     },
     {
         "id": 1932752,
@@ -2493,7 +3284,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Cacyreus",
-        "occurrenceCount": 27646
+        "occurrenceCount": 27646,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636124276/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Julien Lepage",
+            "rightsHolder": "Julien Lepage",
+            "source": "https://www.gbif.org/occurrence/6196014516"
+        }
     },
     {
         "id": 1700023,
@@ -2506,7 +3304,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Gomphocerippus",
-        "occurrenceCount": 27515
+        "occurrenceCount": 27515,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681564485/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "elodie8162",
+            "rightsHolder": "elodie8162",
+            "source": "https://www.gbif.org/occurrence/6441471494"
+        }
     },
     {
         "id": 1077829,
@@ -2519,7 +3324,14 @@
         "order": "Coleoptera",
         "family": "Scarabaeidae",
         "genus": "Cetonia",
-        "occurrenceCount": 27164
+        "occurrenceCount": 27164,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615436826/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "charlie chaviano",
+            "rightsHolder": "charlie chaviano",
+            "source": "https://www.gbif.org/occurrence/6159340653"
+        }
     },
     {
         "id": 1423875,
@@ -2532,7 +3344,14 @@
         "order": "Odonata",
         "family": "Platycnemididae",
         "genus": "Platycnemis",
-        "occurrenceCount": 27066
+        "occurrenceCount": 27066,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663715979/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6334573826"
+        }
     },
     {
         "id": 1536449,
@@ -2545,7 +3364,14 @@
         "order": "Diptera",
         "family": "Syrphidae",
         "genus": "Episyrphus",
-        "occurrenceCount": 26870
+        "occurrenceCount": 26870,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607968004/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "GRIMA Laurent",
+            "rightsHolder": "GRIMA Laurent",
+            "source": "https://www.gbif.org/occurrence/6130230069"
+        }
     },
     {
         "id": 1926260,
@@ -2558,7 +3384,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Cupido",
-        "occurrenceCount": 26013
+        "occurrenceCount": 26013,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651248685/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6907551447"
+        }
     },
     {
         "id": 1713302,
@@ -2571,7 +3404,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Aiolopus",
-        "occurrenceCount": 25956
+        "occurrenceCount": 25956,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610407516/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6130056726"
+        }
     },
     {
         "id": 5051752,
@@ -2584,7 +3424,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Anax",
-        "occurrenceCount": 25878
+        "occurrenceCount": 25878,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669712402/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6353131546"
+        }
     },
     {
         "id": 1792418,
@@ -2597,7 +3444,14 @@
         "order": "Lepidoptera",
         "family": "Noctuidae",
         "genus": "Autographa",
-        "occurrenceCount": 25526
+        "occurrenceCount": 25526,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627960133/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Noé Fleury Frouart",
+            "rightsHolder": "Noé Fleury Frouart",
+            "source": "https://www.gbif.org/occurrence/6185887611"
+        }
     },
     {
         "id": 1688020,
@@ -2610,7 +3464,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Leptophyes",
-        "occurrenceCount": 24976
+        "occurrenceCount": 24976,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650195428/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "petitcrabe",
+            "rightsHolder": "petitcrabe",
+            "source": "https://www.gbif.org/occurrence/6273767506"
+        }
     },
     {
         "id": 8016522,
@@ -2623,7 +3484,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Maculinea",
-        "occurrenceCount": 24817
+        "occurrenceCount": 24817,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700087579/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6452387371"
+        }
     },
     {
         "id": 1922311,
@@ -2636,7 +3504,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Maculinea",
-        "occurrenceCount": 24529
+        "occurrenceCount": 24529,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674803162/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Eric Toro Delgado",
+            "rightsHolder": "Eric Toro Delgado",
+            "source": "https://www.gbif.org/occurrence/6399537981"
+        }
     },
     {
         "id": 1920258,
@@ -2649,7 +3524,14 @@
         "order": "Lepidoptera",
         "family": "Pieridae",
         "genus": "Pontia",
-        "occurrenceCount": 24182
+        "occurrenceCount": 24182,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628002197/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6185094865"
+        }
     },
     {
         "id": 1711091,
@@ -2662,7 +3544,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Stethophyma",
-        "occurrenceCount": 24131
+        "occurrenceCount": 24131,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688673846/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Sylvain Montagner",
+            "rightsHolder": "Sylvain Montagner",
+            "source": "https://www.gbif.org/occurrence/6451586058"
+        }
     },
     {
         "id": 1428308,
@@ -2675,7 +3564,14 @@
         "order": "Odonata",
         "family": "Libellulidae",
         "genus": "Sympetrum",
-        "occurrenceCount": 24104
+        "occurrenceCount": 24104,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660973107/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Clément Maouche",
+            "rightsHolder": "Clément Maouche",
+            "source": "https://www.gbif.org/occurrence/6320229947"
+        }
     },
     {
         "id": 1340405,
@@ -2688,7 +3584,14 @@
         "order": "Hymenoptera",
         "family": "Apidae",
         "genus": "Bombus",
-        "occurrenceCount": 23962
+        "occurrenceCount": 23962,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624339888/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "anasacuta",
+            "rightsHolder": "anasacuta",
+            "source": "https://www.gbif.org/occurrence/6178628689"
+        }
     },
     {
         "id": 1920851,
@@ -2701,7 +3604,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Elkalyce",
-        "occurrenceCount": 23936
+        "occurrenceCount": 23936,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641566434/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "DDutrey",
+            "rightsHolder": "DDutrey",
+            "source": "https://www.gbif.org/occurrence/6480142195"
+        }
     },
     {
         "id": 1077130,
@@ -2714,7 +3624,14 @@
         "order": "Coleoptera",
         "family": "Scarabaeidae",
         "genus": "Oxythyrea",
-        "occurrenceCount": 23884
+        "occurrenceCount": 23884,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610923176/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Cyril Beguet",
+            "rightsHolder": "Cyril Beguet",
+            "source": "https://www.gbif.org/occurrence/6130803723"
+        }
     },
     {
         "id": 1913351,
@@ -2727,7 +3644,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Mellicta",
-        "occurrenceCount": 23582
+        "occurrenceCount": 23582,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648157082/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6234346108"
+        }
     },
     {
         "id": 1423891,
@@ -2740,7 +3664,14 @@
         "order": "Odonata",
         "family": "Platycnemididae",
         "genus": "Platycnemis",
-        "occurrenceCount": 23424
+        "occurrenceCount": 23424,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648493254/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6234261769"
+        }
     },
     {
         "id": 1340503,
@@ -2753,7 +3684,14 @@
         "order": "Hymenoptera",
         "family": "Apidae",
         "genus": "Bombus",
-        "occurrenceCount": 23400
+        "occurrenceCount": 23400,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619789018/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6170923361"
+        }
     },
     {
         "id": 4456183,
@@ -2766,7 +3704,8 @@
         "order": "Coleoptera",
         "family": "Salpingidae",
         "genus": "Salpingus",
-        "occurrenceCount": 23042
+        "occurrenceCount": 23042,
+        "image": null
     },
     {
         "id": 1425137,
@@ -2779,7 +3718,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Boyeria",
-        "occurrenceCount": 23028
+        "occurrenceCount": 23028,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679007599/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "harry beaman",
+            "rightsHolder": "harry beaman",
+            "source": "https://www.gbif.org/occurrence/6398633194"
+        }
     },
     {
         "id": 5107219,
@@ -2792,7 +3738,14 @@
         "order": "Lepidoptera",
         "family": "Zygaenidae",
         "genus": "Zygaena",
-        "occurrenceCount": 22879
+        "occurrenceCount": 22879,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645151945/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "eloise kerroux",
+            "rightsHolder": "eloise kerroux",
+            "source": "https://www.gbif.org/occurrence/6236410708"
+        }
     },
     {
         "id": 5138561,
@@ -2805,7 +3758,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Plebejus",
-        "occurrenceCount": 22653
+        "occurrenceCount": 22653,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649612104/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6251553648"
+        }
     },
     {
         "id": 1700841,
@@ -2818,7 +3778,8 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Chrysochraon",
-        "occurrenceCount": 22472
+        "occurrenceCount": 22472,
+        "image": null
     },
     {
         "id": 8138711,
@@ -2831,7 +3792,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Apatura",
-        "occurrenceCount": 22328
+        "occurrenceCount": 22328,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665679664/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Geoff Morgan",
+            "rightsHolder": "Geoff Morgan",
+            "source": "https://www.gbif.org/occurrence/6334172933"
+        }
     },
     {
         "id": 5748854,
@@ -2844,7 +3812,8 @@
         "order": "Coleoptera",
         "family": "Monotomidae",
         "genus": "Rhizophagus",
-        "occurrenceCount": 22238
+        "occurrenceCount": 22238,
+        "image": null
     },
     {
         "id": 8176911,
@@ -2857,7 +3826,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Hipparchia",
-        "occurrenceCount": 22175
+        "occurrenceCount": 22175,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678355716/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6399128600"
+        }
     },
     {
         "id": 4535510,
@@ -2870,7 +3846,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Minois",
-        "occurrenceCount": 22041
+        "occurrenceCount": 22041,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692848593/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Nouailhane",
+            "rightsHolder": "Adrien Nouailhane",
+            "source": "https://www.gbif.org/occurrence/6431313480"
+        }
     },
     {
         "id": 1423011,
@@ -2883,7 +3866,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Erythromma",
-        "occurrenceCount": 21955
+        "occurrenceCount": 21955,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661519315/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6321182893"
+        }
     },
     {
         "id": 8356077,
@@ -2896,7 +3886,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Ephippiger",
-        "occurrenceCount": 21882
+        "occurrenceCount": 21882,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644888125/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "eloise kerroux",
+            "rightsHolder": "eloise kerroux",
+            "source": "https://www.gbif.org/occurrence/6235479454"
+        }
     },
     {
         "id": 1703254,
@@ -2909,7 +3906,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Calliptamus",
-        "occurrenceCount": 21801
+        "occurrenceCount": 21801,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696740515/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6442072439"
+        }
     },
     {
         "id": 5878832,
@@ -2922,7 +3926,8 @@
         "order": "Coleoptera",
         "family": "Elateridae",
         "genus": "Melanotus",
-        "occurrenceCount": 21547
+        "occurrenceCount": 21547,
+        "image": null
     },
     {
         "id": 4448819,
@@ -2935,7 +3940,14 @@
         "order": "Coleoptera",
         "family": "Cleridae",
         "genus": "Thanasimus",
-        "occurrenceCount": 21214
+        "occurrenceCount": 21214,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616989005/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Héléna Pinto-Barraud",
+            "rightsHolder": "Héléna Pinto-Barraud",
+            "source": "https://www.gbif.org/occurrence/6162850275"
+        }
     },
     {
         "id": 1710962,
@@ -2948,7 +3960,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Stenobothrus",
-        "occurrenceCount": 21194
+        "occurrenceCount": 21194,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680841540/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6413633119"
+        }
     },
     {
         "id": 1710463,
@@ -2961,7 +3980,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Pezotettix",
-        "occurrenceCount": 20984
+        "occurrenceCount": 20984,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639527601/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "eloise kerroux",
+            "rightsHolder": "eloise kerroux",
+            "source": "https://www.gbif.org/occurrence/6234378948"
+        }
     },
     {
         "id": 1311527,
@@ -2974,7 +4000,14 @@
         "order": "Hymenoptera",
         "family": "Vespidae",
         "genus": "Vespa",
-        "occurrenceCount": 20912
+        "occurrenceCount": 20912,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619558087/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Charly Jestin-Bellanger",
+            "rightsHolder": "Charly Jestin-Bellanger",
+            "source": "https://www.gbif.org/occurrence/6170821761"
+        }
     },
     {
         "id": 1422010,
@@ -2987,7 +4020,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Coenagrion",
-        "occurrenceCount": 20850
+        "occurrenceCount": 20850,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649992526/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6252235698"
+        }
     },
     {
         "id": 5141262,
@@ -3000,7 +4040,14 @@
         "order": "Lepidoptera",
         "family": "Papilionidae",
         "genus": "Zerynthia",
-        "occurrenceCount": 20785
+        "occurrenceCount": 20785,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625416171/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Noé Fleury Frouart",
+            "rightsHolder": "Noé Fleury Frouart",
+            "source": "https://www.gbif.org/occurrence/6184807601"
+        }
     },
     {
         "id": 5019591,
@@ -3013,7 +4060,8 @@
         "order": "Coleoptera",
         "family": "Curculionidae",
         "genus": "Xyleborus",
-        "occurrenceCount": 20566
+        "occurrenceCount": 20566,
+        "image": null
     },
     {
         "id": 1945569,
@@ -3026,7 +4074,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Spialia",
-        "occurrenceCount": 20538
+        "occurrenceCount": 20538,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641521854/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6236276620"
+        }
     },
     {
         "id": 1427020,
@@ -3039,7 +4094,14 @@
         "order": "Odonata",
         "family": "Calopterygidae",
         "genus": "Calopteryx",
-        "occurrenceCount": 20535
+        "occurrenceCount": 20535,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645021226/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "michael_martinez64",
+            "rightsHolder": "michael_martinez64",
+            "source": "https://www.gbif.org/occurrence/6234211454"
+        }
     },
     {
         "id": 1425203,
@@ -3052,7 +4114,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Aeshna",
-        "occurrenceCount": 20354
+        "occurrenceCount": 20354,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669713515/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6352788674"
+        }
     },
     {
         "id": 4388646,
@@ -3065,7 +4134,14 @@
         "order": "Hemiptera",
         "family": "Coreidae",
         "genus": "Coreus",
-        "occurrenceCount": 20186
+        "occurrenceCount": 20186,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609230277/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Matthieu Trotignon",
+            "rightsHolder": "Matthieu Trotignon",
+            "source": "https://www.gbif.org/occurrence/6130270634"
+        }
     },
     {
         "id": 1690687,
@@ -3078,7 +4154,8 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Decticus",
-        "occurrenceCount": 20080
+        "occurrenceCount": 20080,
+        "image": null
     },
     {
         "id": 7633472,
@@ -3091,7 +4168,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Hesperia",
-        "occurrenceCount": 19869
+        "occurrenceCount": 19869,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735491109/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6919627500"
+        }
     },
     {
         "id": 1708512,
@@ -3104,7 +4188,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Chorthippus",
-        "occurrenceCount": 19758
+        "occurrenceCount": 19758,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701048419/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6451830525"
+        }
     },
     {
         "id": 1699491,
@@ -3117,7 +4208,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Euchorthippus",
-        "occurrenceCount": 19732
+        "occurrenceCount": 19732,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679179841/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Quirijn V",
+            "rightsHolder": "Quirijn V",
+            "source": "https://www.gbif.org/occurrence/6399088546"
+        }
     },
     {
         "id": 1423018,
@@ -3130,7 +4228,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Erythromma",
-        "occurrenceCount": 19313
+        "occurrenceCount": 19313,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646628970/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Patrick Le Mao",
+            "rightsHolder": "Patrick Le Mao",
+            "source": "https://www.gbif.org/occurrence/6235710061"
+        }
     },
     {
         "id": 1426246,
@@ -3143,7 +4248,14 @@
         "order": "Odonata",
         "family": "Gomphidae",
         "genus": "Onychogomphus",
-        "occurrenceCount": 19237
+        "occurrenceCount": 19237,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676731589/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Olivier Morel",
+            "rightsHolder": "Olivier Morel",
+            "source": "https://www.gbif.org/occurrence/6398562178"
+        }
     },
     {
         "id": 1690685,
@@ -3156,7 +4268,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Decticus",
-        "occurrenceCount": 19223
+        "occurrenceCount": 19223,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668884354/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6353391449"
+        }
     },
     {
         "id": 1424076,
@@ -3169,7 +4288,14 @@
         "order": "Odonata",
         "family": "Lestidae",
         "genus": "Lestes",
-        "occurrenceCount": 19075
+        "occurrenceCount": 19075,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655457365/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6274045799"
+        }
     },
     {
         "id": 1929270,
@@ -3182,7 +4308,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lycaena",
-        "occurrenceCount": 18717
+        "occurrenceCount": 18717,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656427578/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Thomas Brel",
+            "rightsHolder": "Thomas Brel",
+            "source": "https://www.gbif.org/occurrence/6274307453"
+        }
     },
     {
         "id": 7809779,
@@ -3195,7 +4328,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Fabriciana",
-        "occurrenceCount": 18626
+        "occurrenceCount": 18626,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686059840/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "harry beaman",
+            "rightsHolder": "harry beaman",
+            "source": "https://www.gbif.org/occurrence/6423042391"
+        }
     },
     {
         "id": 1424038,
@@ -3208,7 +4348,14 @@
         "order": "Odonata",
         "family": "Lestidae",
         "genus": "Lestes",
-        "occurrenceCount": 18605
+        "occurrenceCount": 18605,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664882386/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6334874624"
+        }
     },
     {
         "id": 10480031,
@@ -3221,7 +4368,14 @@
         "order": "Coleoptera",
         "family": "Cerambycidae",
         "genus": "Rutpela",
-        "occurrenceCount": 18302
+        "occurrenceCount": 18302,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664882093/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6333930612"
+        }
     },
     {
         "id": 1924713,
@@ -3234,7 +4388,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lampides",
-        "occurrenceCount": 18288
+        "occurrenceCount": 18288,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707522780/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "DDutrey",
+            "rightsHolder": "DDutrey",
+            "source": "https://www.gbif.org/occurrence/6479116255"
+        }
     },
     {
         "id": 1924097,
@@ -3247,7 +4408,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Glaucopsyche",
-        "occurrenceCount": 18282
+        "occurrenceCount": 18282,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634202313/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Crebassa Jason",
+            "rightsHolder": "Crebassa Jason",
+            "source": "https://www.gbif.org/occurrence/6195677243"
+        }
     },
     {
         "id": 1686202,
@@ -3260,7 +4428,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Phaneroptera",
-        "occurrenceCount": 18076
+        "occurrenceCount": 18076,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654271663/original.jpg",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "creator": "Jean-Paul Boerekamps",
+            "rightsHolder": "Jean-Paul Boerekamps",
+            "source": "https://www.gbif.org/occurrence/6273577993"
+        }
     },
     {
         "id": 1798408,
@@ -3273,7 +4448,14 @@
         "order": "Lepidoptera",
         "family": "Erebidae",
         "genus": "Euclidia",
-        "occurrenceCount": 17903
+        "occurrenceCount": 17903,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634142006/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Sébastien Storck",
+            "rightsHolder": "Sébastien Storck",
+            "source": "https://www.gbif.org/occurrence/6188023257"
+        }
     },
     {
         "id": 4525078,
@@ -3286,7 +4468,14 @@
         "order": "Lepidoptera",
         "family": "Geometridae",
         "genus": "Chiasmia",
-        "occurrenceCount": 17794
+        "occurrenceCount": 17794,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630894157/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6184889096"
+        }
     },
     {
         "id": 1911093,
@@ -3299,7 +4488,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Coenonympha",
-        "occurrenceCount": 17717
+        "occurrenceCount": 17717,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669073046/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "DDutrey",
+            "rightsHolder": "DDutrey",
+            "source": "https://www.gbif.org/occurrence/6479302743"
+        }
     },
     {
         "id": 2078852,
@@ -3312,7 +4508,14 @@
         "order": "Hemiptera",
         "family": "Pentatomidae",
         "genus": "Nezara",
-        "occurrenceCount": 17703
+        "occurrenceCount": 17703,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607902310/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Matthieu Trotignon",
+            "rightsHolder": "Matthieu Trotignon",
+            "source": "https://www.gbif.org/occurrence/6130400020"
+        }
     },
     {
         "id": 1703827,
@@ -3325,7 +4528,8 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Stauroderus",
-        "occurrenceCount": 17569
+        "occurrenceCount": 17569,
+        "image": null
     },
     {
         "id": 1702101,
@@ -3338,7 +4542,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Anacridium",
-        "occurrenceCount": 17451
+        "occurrenceCount": 17451,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610994612/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Jean Jacques Godon",
+            "rightsHolder": "Jean Jacques Godon",
+            "source": "https://www.gbif.org/occurrence/6130659939"
+        }
     },
     {
         "id": 8404037,
@@ -3351,7 +4562,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Pyronia",
-        "occurrenceCount": 17439
+        "occurrenceCount": 17439,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650666171/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6252128975"
+        }
     },
     {
         "id": 5820507,
@@ -3364,7 +4582,14 @@
         "order": "Coleoptera",
         "family": "Cerambycidae",
         "genus": "Cerambyx",
-        "occurrenceCount": 17432
+        "occurrenceCount": 17432,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614524856/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6147227478"
+        }
     },
     {
         "id": 1894268,
@@ -3377,7 +4602,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Clossiana",
-        "occurrenceCount": 16907
+        "occurrenceCount": 16907,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638715705/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Jean Meunier",
+            "rightsHolder": "Jean Meunier",
+            "source": "https://www.gbif.org/occurrence/6234297220"
+        }
     },
     {
         "id": 4458482,
@@ -3390,7 +4622,14 @@
         "order": "Coleoptera",
         "family": "Oedemeridae",
         "genus": "Oedemera",
-        "occurrenceCount": 16834
+        "occurrenceCount": 16834,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641570852/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "ju_stine",
+            "rightsHolder": "ju_stine",
+            "source": "https://www.gbif.org/occurrence/6234231056"
+        }
     },
     {
         "id": 1929659,
@@ -3403,7 +4642,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Lycaena",
-        "occurrenceCount": 16825
+        "occurrenceCount": 16825,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683708971/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6413590307"
+        }
     },
     {
         "id": 5051951,
@@ -3416,7 +4662,14 @@
         "order": "Odonata",
         "family": "Gomphidae",
         "genus": "Gomphus",
-        "occurrenceCount": 16672
+        "occurrenceCount": 16672,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645442905/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aurélien Coste",
+            "rightsHolder": "Aurélien Coste",
+            "source": "https://www.gbif.org/occurrence/6234161503"
+        }
     },
     {
         "id": 7768674,
@@ -3429,7 +4682,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Melitaea",
-        "occurrenceCount": 16621
+        "occurrenceCount": 16621,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668339871/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6353281645"
+        }
     },
     {
         "id": 1720967,
@@ -3442,7 +4702,14 @@
         "order": "Orthoptera",
         "family": "Gryllidae",
         "genus": "Oecanthus",
-        "occurrenceCount": 16462
+        "occurrenceCount": 16462,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691523266/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Louis Aureglia",
+            "rightsHolder": "Louis Aureglia",
+            "source": "https://www.gbif.org/occurrence/6431787494"
+        }
     },
     {
         "id": 1893137,
@@ -3455,7 +4722,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Arethusana",
-        "occurrenceCount": 16284
+        "occurrenceCount": 16284,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708324788/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Yves Bas",
+            "rightsHolder": "Yves Bas",
+            "source": "https://www.gbif.org/occurrence/6481074426"
+        }
     },
     {
         "id": 1071240,
@@ -3468,7 +4742,8 @@
         "order": "Coleoptera",
         "family": "Geotrupidae",
         "genus": "Anoplotrupes",
-        "occurrenceCount": 16223
+        "occurrenceCount": 16223,
+        "image": null
     },
     {
         "id": 5743112,
@@ -3481,7 +4756,14 @@
         "order": "Coleoptera",
         "family": "Lucanidae",
         "genus": "Dorcus",
-        "occurrenceCount": 16214
+        "occurrenceCount": 16214,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607192054/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Sylvain Montagner",
+            "rightsHolder": "Sylvain Montagner",
+            "source": "https://www.gbif.org/occurrence/6131016022"
+        }
     },
     {
         "id": 8035998,
@@ -3494,7 +4776,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Hipparchia",
-        "occurrenceCount": 16104
+        "occurrenceCount": 16104,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698360270/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Denis Forzy",
+            "rightsHolder": "Denis Forzy",
+            "source": "https://www.gbif.org/occurrence/6451975527"
+        }
     },
     {
         "id": 1700335,
@@ -3507,7 +4796,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Oedipoda",
-        "occurrenceCount": 16026
+        "occurrenceCount": 16026,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682237833/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "harry beaman",
+            "rightsHolder": "harry beaman",
+            "source": "https://www.gbif.org/occurrence/6520736468"
+        }
     },
     {
         "id": 1896957,
@@ -3520,7 +4816,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Charaxes",
-        "occurrenceCount": 15952
+        "occurrenceCount": 15952,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660680340/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Lucas Fleury",
+            "rightsHolder": "Lucas Fleury",
+            "source": "https://www.gbif.org/occurrence/6320550839"
+        }
     },
     {
         "id": 5141297,
@@ -3533,7 +4836,14 @@
         "order": "Lepidoptera",
         "family": "Papilionidae",
         "genus": "Zerynthia",
-        "occurrenceCount": 15818
+        "occurrenceCount": 15818,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632688836/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "dachsise",
+            "rightsHolder": "dachsise",
+            "source": "https://www.gbif.org/occurrence/6187991116"
+        }
     },
     {
         "id": 1922584,
@@ -3546,7 +4856,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Pseudophilotes",
-        "occurrenceCount": 15588
+        "occurrenceCount": 15588,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628002111/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6184952522"
+        }
     },
     {
         "id": 4485824,
@@ -3559,7 +4876,8 @@
         "order": "Hemiptera",
         "family": "Pentatomidae",
         "genus": "Dolycoris",
-        "occurrenceCount": 15467
+        "occurrenceCount": 15467,
+        "image": null
     },
     {
         "id": 4532122,
@@ -3572,7 +4890,14 @@
         "order": "Lepidoptera",
         "family": "Crambidae",
         "genus": "Cydalima",
-        "occurrenceCount": 15194
+        "occurrenceCount": 15194,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633868848/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Sylvain Montagner",
+            "rightsHolder": "Sylvain Montagner",
+            "source": "https://www.gbif.org/occurrence/6187938087"
+        }
     },
     {
         "id": 8073674,
@@ -3585,7 +4910,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Thymelicus",
-        "occurrenceCount": 15109
+        "occurrenceCount": 15109,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664768751/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Frank Sengpiel",
+            "rightsHolder": "Frank Sengpiel",
+            "source": "https://www.gbif.org/occurrence/6352975744"
+        }
     },
     {
         "id": 1424067,
@@ -3598,7 +4930,14 @@
         "order": "Odonata",
         "family": "Lestidae",
         "genus": "Lestes",
-        "occurrenceCount": 15099
+        "occurrenceCount": 15099,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/677493523/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "harry beaman",
+            "rightsHolder": "harry beaman",
+            "source": "https://www.gbif.org/occurrence/6398774013"
+        }
     },
     {
         "id": 1631959,
@@ -3611,7 +4950,14 @@
         "order": "Diptera",
         "family": "Ceratopogonidae",
         "genus": "Culicoides",
-        "occurrenceCount": 15005
+        "occurrenceCount": 15005,
+        "image": {
+            "url": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.12_102.b8184e53-c22c-4f68-b46d-e051d7fefd84.jpg?subunit=1024.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": null,
+            "rightsHolder": null,
+            "source": "https://www.gbif.org/occurrence/2249045187"
+        }
     },
     {
         "id": 4429760,
@@ -3624,7 +4970,8 @@
         "order": "Coleoptera",
         "family": "Cantharidae",
         "genus": "Rhagonycha",
-        "occurrenceCount": 14960
+        "occurrenceCount": 14960,
+        "image": null
     },
     {
         "id": 1920864,
@@ -3637,7 +4984,14 @@
         "order": "Lepidoptera",
         "family": "Lycaenidae",
         "genus": "Elkalyce",
-        "occurrenceCount": 14883
+        "occurrenceCount": 14883,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651247824/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Antoine Thivolle",
+            "rightsHolder": "Antoine Thivolle",
+            "source": "https://www.gbif.org/occurrence/6906912464"
+        }
     },
     {
         "id": 1423317,
@@ -3650,7 +5004,14 @@
         "order": "Odonata",
         "family": "Coenagrionidae",
         "genus": "Ischnura",
-        "occurrenceCount": 14653
+        "occurrenceCount": 14653,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655294132/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "GRIMA Laurent",
+            "rightsHolder": "GRIMA Laurent",
+            "source": "https://www.gbif.org/occurrence/6273450407"
+        }
     },
     {
         "id": 1684419,
@@ -3663,7 +5024,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Tessellana",
-        "occurrenceCount": 14627
+        "occurrenceCount": 14627,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635521982/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aubin NORMAND",
+            "rightsHolder": "Aubin NORMAND",
+            "source": "https://www.gbif.org/occurrence/6195661637"
+        }
     },
     {
         "id": 4485776,
@@ -3676,7 +5044,14 @@
         "order": "Hemiptera",
         "family": "Pentatomidae",
         "genus": "Palomena",
-        "occurrenceCount": 14553
+        "occurrenceCount": 14553,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608891309/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Samuel Paitreault",
+            "rightsHolder": "Samuel Paitreault",
+            "source": "https://www.gbif.org/occurrence/6131091703"
+        }
     },
     {
         "id": 1686243,
@@ -3689,7 +5064,14 @@
         "order": "Orthoptera",
         "family": "Tettigoniidae",
         "genus": "Phaneroptera",
-        "occurrenceCount": 14546
+        "occurrenceCount": 14546,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713358002/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6479644236"
+        }
     },
     {
         "id": 1789695,
@@ -3702,7 +5084,14 @@
         "order": "Lepidoptera",
         "family": "Noctuidae",
         "genus": "Noctua",
-        "occurrenceCount": 14501
+        "occurrenceCount": 14501,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613737346/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Matthieu Le Goïc",
+            "rightsHolder": "Matthieu Le Goïc",
+            "source": "https://www.gbif.org/occurrence/6147483540"
+        }
     },
     {
         "id": 1957572,
@@ -3715,7 +5104,14 @@
         "order": "Lepidoptera",
         "family": "Geometridae",
         "genus": "Peribatodes",
-        "occurrenceCount": 14483
+        "occurrenceCount": 14483,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635479669/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6195229758"
+        }
     },
     {
         "id": 4452097,
@@ -3728,7 +5124,8 @@
         "order": "Coleoptera",
         "family": "Cerylonidae",
         "genus": "Cerylon",
-        "occurrenceCount": 14475
+        "occurrenceCount": 14475,
+        "image": null
     },
     {
         "id": 1425146,
@@ -3741,7 +5138,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Brachytron",
-        "occurrenceCount": 14368
+        "occurrenceCount": 14368,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646627149/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Benjamin Rozier",
+            "rightsHolder": "Benjamin Rozier",
+            "source": "https://www.gbif.org/occurrence/6235174324"
+        }
     },
     {
         "id": 1710561,
@@ -3754,7 +5158,14 @@
         "order": "Orthoptera",
         "family": "Acrididae",
         "genus": "Mecostethus",
-        "occurrenceCount": 14351
+        "occurrenceCount": 14351,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697201331/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Adrien Cozannet",
+            "rightsHolder": "Adrien Cozannet",
+            "source": "https://www.gbif.org/occurrence/6441700328"
+        }
     },
     {
         "id": 4524376,
@@ -3767,7 +5178,14 @@
         "order": "Lepidoptera",
         "family": "Geometridae",
         "genus": "Camptogramma",
-        "occurrenceCount": 14098
+        "occurrenceCount": 14098,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619861269/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Céline",
+            "rightsHolder": "Céline",
+            "source": "https://www.gbif.org/occurrence/6352666448"
+        }
     },
     {
         "id": 1340301,
@@ -3780,7 +5198,14 @@
         "order": "Hymenoptera",
         "family": "Apidae",
         "genus": "Bombus",
-        "occurrenceCount": 14000
+        "occurrenceCount": 14000,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626298310/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Sylvain Montagner",
+            "rightsHolder": "Sylvain Montagner",
+            "source": "https://www.gbif.org/occurrence/6184764453"
+        }
     },
     {
         "id": 2103138,
@@ -3793,7 +5218,14 @@
         "order": "Neuroptera",
         "family": "Ascalaphidae",
         "genus": "Libelloides",
-        "occurrenceCount": 13973
+        "occurrenceCount": 13973,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635668911/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Aurélien Coste",
+            "rightsHolder": "Aurélien Coste",
+            "source": "https://www.gbif.org/occurrence/6195350224"
+        }
     },
     {
         "id": 1949938,
@@ -3806,7 +5238,14 @@
         "order": "Lepidoptera",
         "family": "Hesperiidae",
         "genus": "Pyrgus",
-        "occurrenceCount": 13752
+        "occurrenceCount": 13752,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636539442/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Christoph Moning",
+            "rightsHolder": "Christoph Moning",
+            "source": "https://www.gbif.org/occurrence/6234375998"
+        }
     },
     {
         "id": 7791558,
@@ -3819,7 +5258,14 @@
         "order": "Lepidoptera",
         "family": "Nymphalidae",
         "genus": "Erebia",
-        "occurrenceCount": 13743
+        "occurrenceCount": 13743,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673416015/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "desertnaturalist",
+            "rightsHolder": "desertnaturalist",
+            "source": "https://www.gbif.org/occurrence/6452670930"
+        }
     },
     {
         "id": 1956440,
@@ -3832,7 +5278,14 @@
         "order": "Lepidoptera",
         "family": "Geometridae",
         "genus": "Ematurga",
-        "occurrenceCount": 13706
+        "occurrenceCount": 13706,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632648118/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Paco Cardenas",
+            "rightsHolder": "Paco Cardenas",
+            "source": "https://www.gbif.org/occurrence/6188370229"
+        }
     },
     {
         "id": 1425264,
@@ -3845,7 +5298,14 @@
         "order": "Odonata",
         "family": "Aeshnidae",
         "genus": "Aeshna",
-        "occurrenceCount": 13633
+        "occurrenceCount": 13633,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696419529/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Olmes W",
+            "rightsHolder": "Olmes W",
+            "source": "https://www.gbif.org/occurrence/6441865961"
+        }
     },
     {
         "id": 1722140,
@@ -3858,6 +5318,13 @@
         "order": "Orthoptera",
         "family": "Gryllidae",
         "genus": "Eumodicogryllus",
-        "occurrenceCount": 13627
+        "occurrenceCount": 13627,
+        "image": {
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614173889/original.jpg",
+            "license": "http://creativecommons.org/licenses/by/4.0/",
+            "creator": "Mélina Noël",
+            "rightsHolder": "Mélina Noël",
+            "source": "https://www.gbif.org/occurrence/6147351134"
+        }
     }
 ]

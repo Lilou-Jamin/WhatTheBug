@@ -19,6 +19,7 @@ export interface Species {
     genus?: string | null;
 
     occurrenceCount?: number;
+    image?: SpeciesImage | null;
 }
 
 export interface Prediction extends Species {
@@ -63,4 +64,12 @@ export interface IdentificationResponse {
 export interface ApiError {
     success: false;
     message: string;
+}
+
+export interface SpeciesImage {
+    url: string;
+    license: string;
+    creator?: string | null;
+    rightsHolder?: string | null;
+    source: string;
 }

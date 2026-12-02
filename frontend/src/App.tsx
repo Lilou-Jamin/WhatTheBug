@@ -10,6 +10,7 @@ import HomePage from "./pages/HomePage";
 import IdentifyPage from "./pages/IdentifyPage";
 import ExplorePage from "./pages/ExplorePage";
 import AboutPage from "./pages/AboutPage";
+import SpeciesDetailPage from "./pages/SpeciesDetailPage";
 
 export default function App() {
 
@@ -38,6 +39,11 @@ export default function App() {
                     <Route
                         path="about"
                         element={<AboutPage />}
+                    />
+
+                    <Route
+                        path="species/:id"
+                        element={<SpeciesDetailPage />}
                     />
 
                     <Route

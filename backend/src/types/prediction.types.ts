@@ -12,6 +12,7 @@ export interface Species {
     genus?: string | null;
 
     occurrenceCount?: number;
+    image?: SpeciesImage | null;
 }
 
 export type IdentificationStatus =
@@ -62,4 +63,12 @@ export interface AIHealthResponse {
     model: string;
     device: string;
     speciesCount: number;
+}
+
+export interface SpeciesImage {
+    url: string;
+    license: string;
+    creator?: string | null;
+    rightsHolder?: string | null;
+    source: string;
 }
