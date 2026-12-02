@@ -5,6 +5,7 @@ import torch
 import open_clip
 from PIL import Image
 
+import hashlib
 
 class InsectClassifier:
 
@@ -47,22 +48,107 @@ class InsectClassifier:
             return json.load(file)
 
     @torch.inference_mode()
-    def prepare_species(self):
+    def prepare_species(self, batch_size=32):
+
         names = [
             species["scientificName"]
             for species in self.species
         ]
 
-        tokens = self.tokenizer(names).to(self.device)
+        if not names:
+            raise RuntimeError("Le catalogue est vide")
 
-        text_features = self.model.encode_text(tokens)
-
-        text_features = (
-            text_features
-            / text_features.norm(dim=-1, keepdim=True)
+        cache_dir = (
+            Path(__file__).resolve().parent.parent
+            / ".cache"
         )
 
-        return text_features
+        cache_dir.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        cache_content = json.dumps(
+            {
+                "model": self.model_name,
+                "species": names,
+                "cacheVersion": 1
+            },
+            ensure_ascii=False
+        )
+
+        cache_hash = hashlib.sha256(
+            cache_content.encode("utf-8")
+        ).hexdigest()
+
+        cache_path = (
+            cache_dir / f"text_features_{cache_hash}.pt"
+        )
+
+        if cache_path.exists():
+
+            print("Chargement des représentations en cache...")
+
+            try:
+                features = torch.load(
+                    cache_path,
+                    map_location=self.device,
+                    weights_only=True
+                )
+
+                if (
+                    isinstance(features, torch.Tensor)
+                    and features.ndim == 2
+                    and features.shape[0] == len(names)
+                ):
+                    return features
+
+            except Exception:
+                print("Cache invalide, recalcul nécessaire")
+
+        print(
+            f"Préparation de {len(names)} espèces..."
+        )
+
+        all_features = []
+
+        for start in range(0, len(names), batch_size):
+
+            batch = names[start:start + batch_size]
+
+            tokens = self.tokenizer(batch).to(
+                self.device
+            )
+
+            features = self.model.encode_text(tokens)
+
+            features = (
+                features
+                / features.norm(dim=-1, keepdim=True)
+            )
+
+            all_features.append(features.cpu())
+
+            processed = min(
+                start + batch_size,
+                len(names)
+            )
+
+            print(f"Espèces préparées : {processed}/{len(names)}")
+
+        text_features = torch.cat(
+            all_features,
+            dim=0
+        )
+
+        torch.save(
+            text_features,
+            cache_path
+        )
+
+        print("Représentations enregistrées en cache !")
+
+        return text_features.to(self.device)
 
     @torch.inference_mode()
     def predict(self, image: Image.Image, top_k: int = 3):
@@ -100,11 +186,9 @@ class InsectClassifier:
         for score, index in zip(scores[0], indices[0]):
             species = self.species[index.item()]
 
-            predictions.append({
-                "id": species["id"],
-                "scientificName": species["scientificName"],
-                "commonName": species["commonName"],
-                "score": round(score.item() * 100, 2)
-            })
+        predictions.append({
+            **species,
+            "score": round(score.item() * 100, 2)
+        })
 
         return predictions

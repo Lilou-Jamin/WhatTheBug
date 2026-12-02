@@ -1,7 +1,20 @@
-export interface Prediction {
+export interface Species {
     id: number;
+    gbifKey?: number;
     scientificName: string;
     commonName: string;
+
+    kingdom?: string | null;
+    phylum?: string | null;
+    class?: string | null;
+    order?: string | null;
+    family?: string | null;
+    genus?: string | null;
+
+    occurrenceCount?: number;
+}
+
+export interface Prediction extends Species {
     score: number;
 }
 
