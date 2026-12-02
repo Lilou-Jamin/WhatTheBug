@@ -1,0 +1,66 @@
+export type IdentificationStatus =
+    | "identified"
+    | "uncertain"
+    | "unknown"
+    | "not_insect";
+
+export interface Species {
+    id: number;
+    gbifKey?: number;
+
+    scientificName: string;
+    commonName: string;
+
+    kingdom?: string | null;
+    phylum?: string | null;
+    class?: string | null;
+    order?: string | null;
+    family?: string | null;
+    genus?: string | null;
+
+    occurrenceCount?: number;
+}
+
+export interface Prediction extends Species {
+    score: number;
+    similarity: number;
+}
+
+export interface CategoryScore {
+    name: string;
+    score: number;
+}
+
+export interface ImageValidation {
+    isInsect: boolean;
+    category: string;
+    insectScore: number;
+    categories: CategoryScore[];
+}
+
+export interface IdentificationMetrics {
+    bestScore: number;
+    bestSimilarity: number;
+    scoreMargin: number;
+}
+
+export interface IdentificationResponse {
+    success: boolean;
+    processingTimeMs: number;
+
+    model: string;
+    candidateCount: number;
+
+    status: IdentificationStatus;
+    message: string;
+
+    validation: ImageValidation;
+    metrics: IdentificationMetrics | null;
+
+    predictions: Prediction[];
+}
+
+export interface ApiError {
+    success: false;
+    message: string;
+}
